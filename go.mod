@@ -4,7 +4,7 @@ go 1.26.11
 
 require (
 	github.com/anthropics/anthropic-sdk-go/v2 v2.19.0
-	golang.org/x/mod v0.43.0
+	golang.org/x/mod v0.44.0
 )
 
 require (
